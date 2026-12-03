@@ -1,0 +1,11 @@
+{'torch': '2.14.1+cu126', 'torchvision': '0.29.1+cu126', 'device': 'NVIDIA GeForce RTX 4070 Laptop GPU', 'train_size': 600, 'test_size': 100, 'parameters': 25132754}
+Epoch 01/10 | train loss 1.5364 | test loss 1.0532 | test accuracy 78.00%
+Epoch 02/10 | train loss 0.5593 | test loss 0.6376 | test accuracy 76.00%
+Epoch 03/10 | train loss 0.3003 | test loss 0.7243 | test accuracy 72.00%
+Epoch 04/10 | train loss 0.2355 | test loss 0.5785 | test accuracy 79.00%
+Epoch 05/10 | train loss 0.1622 | test loss 0.5745 | test accuracy 75.00%
+Epoch 06/10 | train loss 0.1213 | test loss 0.6282 | test accuracy 77.00%
+Epoch 07/10 | train loss 0.0636 | test loss 0.6197 | test accuracy 78.00%
+Epoch 08/10 | train loss 0.0661 | test loss 0.6578 | test accuracy 83.00%
+Epoch 09/10 | train loss 0.0824 | test loss 0.7289 | test accuracy 76.00%
+Epoch 10/10 | train loss 0.0665 | test loss 0.6309 | test accuracy 79.00%
