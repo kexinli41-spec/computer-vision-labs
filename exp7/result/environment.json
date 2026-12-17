@@ -1,0 +1,27 @@
+{
+  "python": "3.11.17",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "numpy": "2.4.6",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "batch": 16,
+  "epochs": 10,
+  "seed": 42,
+  "runs": {
+    "main": [
+      5,
+      true,
+      1e-05
+    ],
+    "scratch": [
+      10,
+      false,
+      0.001
+    ],
+    "transfer": [
+      10,
+      true,
+      0.0001
+    ]
+  }
+}
