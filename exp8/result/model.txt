@@ -1,0 +1,10 @@
+Stage       Layer         In      Out       Parameters
+encoder     Linear       784      128          100,480
+            ReLU
+encoder     Linear       128       64            8,256
+            ReLU
+decoder     Linear        64      128            8,320
+            ReLU
+decoder     Linear       128      784          101,136
+            Sigmoid
+Total trainable parameters: 218,192

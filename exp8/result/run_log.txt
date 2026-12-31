@@ -1,0 +1,20 @@
+Epoch [ 1/20], Loss: 0.020243   Train MSE: 0.037743   Test MSE: 0.019790
+Epoch [ 2/20], Loss: 0.014252   Train MSE: 0.016486   Test MSE: 0.013579
+Epoch [ 3/20], Loss: 0.012759   Train MSE: 0.012649   Test MSE: 0.011251
+Epoch [ 4/20], Loss: 0.010925   Train MSE: 0.010647   Test MSE: 0.009588
+Epoch [ 5/20], Loss: 0.008094   Train MSE: 0.009288   Test MSE: 0.008581
+Epoch [ 6/20], Loss: 0.008627   Train MSE: 0.008428   Test MSE: 0.007896
+Epoch [ 7/20], Loss: 0.007371   Train MSE: 0.007774   Test MSE: 0.007338
+Epoch [ 8/20], Loss: 0.007056   Train MSE: 0.007251   Test MSE: 0.006925
+Epoch [ 9/20], Loss: 0.006220   Train MSE: 0.006843   Test MSE: 0.006494
+Epoch [10/20], Loss: 0.005709   Train MSE: 0.006515   Test MSE: 0.006244
+Epoch [11/20], Loss: 0.006217   Train MSE: 0.006228   Test MSE: 0.006036
+Epoch [12/20], Loss: 0.006082   Train MSE: 0.005990   Test MSE: 0.005768
+Epoch [13/20], Loss: 0.005795   Train MSE: 0.005786   Test MSE: 0.005661
+Epoch [14/20], Loss: 0.005118   Train MSE: 0.005635   Test MSE: 0.005414
+Epoch [15/20], Loss: 0.006291   Train MSE: 0.005502   Test MSE: 0.005313
+Epoch [16/20], Loss: 0.004739   Train MSE: 0.005366   Test MSE: 0.005183
+Epoch [17/20], Loss: 0.005254   Train MSE: 0.005255   Test MSE: 0.005116
+Epoch [18/20], Loss: 0.004861   Train MSE: 0.005141   Test MSE: 0.005006
+Epoch [19/20], Loss: 0.005212   Train MSE: 0.005048   Test MSE: 0.005050
+Epoch [20/20], Loss: 0.004564   Train MSE: 0.004975   Test MSE: 0.004912

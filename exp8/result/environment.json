@@ -1,0 +1,14 @@
+{
+  "python": "3.11.17",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "train": 60000,
+  "test": 10000,
+  "batch_size": 64,
+  "epochs": 20,
+  "batches": 938,
+  "seed": 42,
+  "parameters": 218192,
+  "lr": 0.001
+}
