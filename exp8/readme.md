@@ -108,5 +108,4 @@
 D:/py_juypter/envs/cv/python.exe autoencoder.py
 D:/py_juypter/envs/cv/python.exe plot_results.py
 D:/py_juypter/envs/cv/python.exe show_results.py
-python build_pdf.py
 ```
